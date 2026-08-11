@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skriv klart dansk"
+  short_description: "Skriv præcist, naturligt og klart dansk"
+  default_prompt: "Brug $skriv-klart-dansk til at omskrive denne tekst klart og naturligt."

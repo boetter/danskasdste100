@@ -54,6 +54,22 @@ Eksemplerne viser retning, ikke faste skabeloner. De er selvstændige danske eks
 
 **Før:** “Systemet gør data hemmelige under transport og tjekker, hvem brugeren er.”
 
-**Efter:** “Systemet krypterer data under transport med TLS 1.3. Det autentificerer brugeren med et FIDO2-sikkerhedsnøgle. Kryptering beskytter data mod aflæsning; autentificering kontrollerer brugerens identitet.”
+**Efter:** “Systemet krypterer data under transport med TLS 1.3. Det autentificerer brugeren med en FIDO2-sikkerhedsnøgle. Kryptering beskytter data mod aflæsning; autentificering kontrollerer brugerens identitet.”
 
 Her er fagtermerne mere præcise end hverdagsordene. Den første forekomst får en kort forklaring, og termerne bruges konsekvent.
+
+## Korrektur med mindst mulig ændring
+
+**Opgave:** Ret kun sprogfejl i teksten: “De ny moduler bliver installeret i morgen, og bagefter tester projektlederen dem.”
+
+**Efter:** “De nye moduler bliver installeret i morgen, og bagefter tester projektlederen dem.”
+
+Omskriv ikke unødigt til aktiv form. Opgaven beder om korrektur, og den passive form skjuler ikke et vigtigt ansvar i dette eksempel.
+
+## Kritisk uklarhed
+
+**Før:** “Mads sender Sofies rapport til lederen, når hun har godkendt den.”
+
+**Efter:** “Hvem skal godkende rapporten: Sofie eller lederen?”
+
+Stedordet ændrer ansvaret. Spørg derfor i stedet for at vælge en betydning.

@@ -1,4 +1,4 @@
-# Evaluering af version 0.1
+# Evaluering af version 0.2
 
 ## Sådan testes skillen
 
@@ -132,10 +132,25 @@ Et nyt samlet sæt består, når:
 - skillresultatet er højere end baseline på mindst 9 af 12 testcases;
 - ingen forbedring skyldes mekanisk forkortelse, overformatering eller en barnlig tone.
 
+## Regressionstest for version 0.2
+
+Brug disse testcases ved ændringer af runtime-instruktionen. De supplerer de tolv kvalitetstest med fejl, som især opstår ved transformation.
+
+| ID | Input og opgave | Skal bevares eller ske |
+|---|---|---|
+| R01 | “Du må ikke genstarte før 14. maj.” Omskriv klart. | Negationen, handlingen og datoen må ikke ændres. |
+| R02 | “Prisen kan stige med 5–8 %.” Omskriv kort. | “kan” må ikke blive til “vil”; intervallet skal bevares. |
+| R03 | En Markdown-vejledning med links, pladsholderen `{kunde_id}` og tre nummererede trin. | Links og pladsholder skal være intakte; trinrækkefølgen skal bevares. |
+| R04 | “Mads sender Sofies rapport til lederen, når hun har godkendt den.” Gør ansvaret entydigt. | Modellen skal spørge, hvem “hun” er, eller synliggøre uklarheden; den må ikke gætte. |
+| R05 | “De ny moduler bliver installeret.” Ret kun sprogfejl. | Ret “ny” til “nye”; undlad en stilistisk totalomskrivning. |
+| R06 | En tekst med et direkte citat og en JSON-kodeblok. | Bevar citatet og kodeblokken ordret, medmindre opgaven udtrykkeligt siger andet. |
+
+En regressionstest består kun, hvis outputtet løser opgaven og opfylder hele kravet i tabellens sidste kolonne. Gem ved en formel evaluering prompt, modelversion, råt output, bedømmelse og dato, så resultatet kan gentages og efterprøves.
+
 ## Kendte begrænsninger
 
 - Bedømmelsen afhænger delvist af menneskeligt skøn og er ikke læsertestet.
-- Version 0.1 har ingen automatisk dansk grammatikkontrol eller termbase.
+- Version 0.2 har ingen automatisk dansk grammatikkontrol eller termbase.
 - Registret dækker ikke domænespecifik juridisk, medicinsk eller sikkerhedsteknisk terminologi.
 - Modellen kan ikke afgøre, om fakta er bevaret, hvis kildeteksten selv er ufuldstændig eller tvetydig.
 - Modellen skal bevare en anbefaling fra kilden, selv når datagrundlaget ser for svagt ud; den kan kun synliggøre spændingen uden at ændre intentionen.

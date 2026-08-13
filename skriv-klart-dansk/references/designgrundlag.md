@@ -1,4 +1,4 @@
-# Designgrundlag 0.1
+# Designgrundlag 0.2
 
 ## Formål og afgrænsning
 
@@ -46,7 +46,9 @@ Materialesamlingen viser klar kommunikation som en kombination af ordvalg, sætn
 
 ## Væsentlige designvalg
 
-- **Tre arbejdsmåder:** Skriv leverer ny tekst, omskriv bevarer inputtets indhold, og revidér viser regel-ID'er og forbedring.
+- **Fire arbejdsmåder:** Skriv leverer ny tekst, omskriv bevarer inputtets indhold, korrekturlæsning retter med mindst mulig indgriben, og revision viser regel-ID'er og forbedring.
+- **Eksplicit transformationskontrol:** Ved omskrivning sammenholder modellen udkastet med aktører, tal, datoer, betingelser, negationer, modalitet og forbehold. Det mindsker risikoen for, at flydende sprog skjuler betydningsændringer.
+- **Format som indhold:** Links, pladsholdere, kode og funktionel nummerering bevares, fordi ændringer kan bryde en arbejdsgang, selv når løbeteksten virker korrekt.
 - **Krav før stil:** Faktabevarelse, sikkerhed, modalitet og entydighed er SKAL. Korthed og aktiv form har undtagelser, når de skader præcision eller naturlighed.
 - **Ingen fast sætningsgrænse:** Længde bruges som signal sammen med antal pointer, indskud og referencer.
 - **Dansk frem for oversættelse:** Reglerne omfatter sammensætninger, bestemthed, kongruens, modalverber, passivformer og engelsk påvirkning.
@@ -56,4 +58,4 @@ Materialesamlingen viser klar kommunikation som en kombination af ordvalg, sætn
 
 ## Versionsantagelser
 
-Version 0.1 antager, at modellen kan udlede målgruppe og formål fra en normal opgavebeskrivelse. Ved manglende, men ikke afgørende, kontekst vælger modellen en rimelig professionel standard. Skillen udfører ikke faktatjek, juridisk kvalitetssikring eller medicinsk validering af sig selv.
+Version 0.2 antager, at modellen kan udlede målgruppe og formål fra en normal opgavebeskrivelse. Ved manglende, men ikke afgørende, kontekst vælger modellen en rimelig professionel standard. Skillen udfører ikke faktatjek, juridisk kvalitetssikring eller medicinsk validering af sig selv.
